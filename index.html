@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Disclosure Tool</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="card" role="main">
+    <h1>Disclosure Evaluation Tool</h1>
+    <p class="lead">Click a button to generate the respective message.</p>
+
+    <div class="controls">
+      <button class="btn" data-msg="Score downgraded from 100 to 0 points due to change in company's disclosure">Down</button>
+      <button class="btn" data-msg="Score upgraded from 0 to 25 points due to change in company's disclosure">Up</button>
+      <button class="btn" data-msg="The company did not publish a CSR report">NoSR</button>
+      <button class="btn" data-msg="No evidence found">NDP</button>
+      <button class="btn" data-msg="Unticked as no relevant information found">UNTCK</button>
+      <button class="btn secondary" id="copyBtn">Copy Text</button>
+      <button class="btn secondary" id="clearBtn">Clear</button>
+    </div>
+
+    <div id="output" aria-live="polite" aria-atomic="true">
+      <div class="notice" id="notice"></div>
+    </div>
+
+    <footer>Custom shortcut (Ctrl+N) still works for “No evidence found”.</footer>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
